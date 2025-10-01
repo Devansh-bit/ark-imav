@@ -1,0 +1,26 @@
+# config/zed_params.yaml
+/zed/zed_node:
+  ros__parameters:
+    # General
+    general.camera_model: "zed"
+    general.camera_name: "zed"
+    general.verbose: false
+
+    # Positional tracking
+    pos_tracking.pos_tracking_enabled: true
+    pos_tracking.publish_tf: true
+    pos_tracking.publish_map_tf: true
+    pos_tracking.area_memory: true
+    pos_tracking.pose_smoothing: true
+    pos_tracking.area_memory_db_path: "/home/ubuntu/areas/indoor.area"
+
+    # Frames
+    # Keep default map->odom->base_link TF chain from wrapper
+    # map_frame and odometry_frame are managed by wrapper TFs
+
+    # Spatial mapping (optional)
+    mapping.mapping_enabled: false         # set true to enable fused point cloud
+    mapping.resolution: 0.05               # meters
+    mapping.max_mapping_range: 8.0         # meters
+    mapping.fused_pointcloud_freq: 2.0     # Hz
+    

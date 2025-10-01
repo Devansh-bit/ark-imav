@@ -1,0 +1,23 @@
+ekf_node:
+  ros__parameters:
+    frequency: 100.0
+    two_d_mode: false
+    publish_tf: true
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+
+    # Input: ZED odometry (nav_msgs/Odometry), typically /zed/zed_node/odom
+    odom0: /zed/zed_node/odom
+    odom0_config: [true, true, true,
+                   true, true, true,
+                   true, true, true,
+                   false, false, false,
+                   false, false, false]
+    odom0_differential: false
+    odom0_relative: false
+
+    # If another source (e.g., LiDAR odom) is added, set odom1 here.
+
+    # IMU can be added later if available (imu0).
